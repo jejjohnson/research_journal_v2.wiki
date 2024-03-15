@@ -12,3 +12,11 @@
 
 * Link to webpage with example access points - [EarthAccess](https://podaac.github.io/tutorials/quarto_text/ECCO.html)
 * also includes other links to other datasets - ECCO, GHRSST, OPERA, Sentinel-6, SMAP, S-MODE
+
+***
+
+**xarray & ml datasets**
+
+* [xarray-tensorstore](https://github.com/google/xarray-tensorstore)
+* [neuralgcm code](https://github.com/google-research/neuralgcm/blob/main/neuralgcm/reference_code/reader.py)
+* [xarray + zarr + dataset + cloud](https://github.com/earth-mover/dataloader-demo)
