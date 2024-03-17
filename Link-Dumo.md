@@ -20,3 +20,10 @@
 * [xarray-tensorstore](https://github.com/google/xarray-tensorstore)
 * [neuralgcm code](https://github.com/google-research/neuralgcm/blob/main/neuralgcm/reference_code/reader.py)
 * [xarray + zarr + dataset + cloud](https://github.com/earth-mover/dataloader-demo)
+
+
+***
+
+**Ensemble Kalman Filter**
+
+* [Iterative Ensemble Smoother](https://github.com/equinor/iterative_ensemble_smoother)
