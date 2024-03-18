@@ -37,4 +37,4 @@
 - knerf - neural fields with keras
 - knerop - neural operators with keras
 - evtX - extreme values with jax and numpyro
-- ddsaX - data-driven sensitivity analysis with jax and numpyro
+- sensaX - data-driven sensitivity analysis with jax and numpyro
