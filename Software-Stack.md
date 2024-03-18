@@ -27,14 +27,16 @@
 ***
 **Data Assimilation**
 
-* xrda - data assimilation
+* xr-assim - data assimilation
 * xrpatcher - 
 
 
 ***
-**Machine Learning**
+
+**Machine Learning Solutions**
 
 - knerf - neural fields with keras
 - knerop - neural operators with keras
-- evtX - extreme values with jax and numpyro
+- extremaX - extreme values with jax and numpyro
 - sensaX - data-driven sensitivity analysis with jax and numpyro
+- fourdvaX - modern 4D Variational Data Assimilation with Jax, JaxOpt, Optimistix, Lineax
