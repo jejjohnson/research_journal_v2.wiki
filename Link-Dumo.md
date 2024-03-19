@@ -27,3 +27,14 @@
 **Ensemble Kalman Filter**
 
 * [Iterative Ensemble Smoother](https://github.com/equinor/iterative_ensemble_smoother)
+
+
+***
+### **Emulators**
+
+**Time Stepper**
+
+* [RollOuts for Neural Operators](https://youtu.be/6Rf7i1Nj8MU?si=Ur6uxKk6XaC22-AT)
+
+
+
