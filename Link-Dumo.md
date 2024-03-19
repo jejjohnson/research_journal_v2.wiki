@@ -38,13 +38,17 @@
 * [Stormer](https://tung-nd.github.io/stormer/)
 * [xiHE - Ocean Model](https://arxiv.org/abs/2402.02995)
 
+**Spatial Operator**: Neural Operator
+
+* [OceanNet](https://arxiv.org/abs/2310.00813)
+
 **Spatial Operator**: Graphs
 
 * [Neural-Lam](https://github.com/joeloskarsson/neural-lam)
 
 **Spatial Operator**: Hybrid
 
-* [Neural-GCM](* [Neural-GCM](https://github.com/google-research/neuralgcm))
+* [Neural-GCM](https://github.com/google-research/neuralgcm)
 
 **Time Stepper**
 
