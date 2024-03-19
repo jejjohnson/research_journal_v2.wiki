@@ -32,6 +32,10 @@
 ***
 ### **Emulators**
 
+**Spatial Operator**: Graphs
+
+* [Neural-Lam](https://github.com/joeloskarsson/neural-lam)
+
 **Time Stepper**
 
 * [RollOuts for Neural Operators](https://youtu.be/6Rf7i1Nj8MU?si=Ur6uxKk6XaC22-AT)
