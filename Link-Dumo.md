@@ -36,6 +36,7 @@
 **Spatial Operator**: Transformer
 
 * [Stormer](https://tung-nd.github.io/stormer/)
+* [xiHE - Ocean Model](https://arxiv.org/abs/2402.02995)
 
 **Spatial Operator**: Graphs
 
