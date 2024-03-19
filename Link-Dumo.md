@@ -41,6 +41,10 @@
 
 * [Neural-Lam](https://github.com/joeloskarsson/neural-lam)
 
+**Spatial Operator**: Hybrid
+
+* [Neural-GCM](* [Neural-GCM](https://github.com/google-research/neuralgcm))
+
 **Time Stepper**
 
 * [RollOuts for Neural Operators](https://youtu.be/6Rf7i1Nj8MU?si=Ur6uxKk6XaC22-AT)
