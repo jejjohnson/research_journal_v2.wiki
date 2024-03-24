@@ -1,0 +1,1 @@
+* Woodbury Matrix Identity - [Wiki](https://en.wikipedia.org/wiki/Woodbury_matrix_identity)
