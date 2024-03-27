@@ -24,6 +24,7 @@
 **Missing Data Challenges**
 * Losses with masks
 * Initialization with missing data
+* Land-Ocean Masks - [ xeofs - nan types](https://xeofs.readthedocs.io/en/latest/overview_2_features.html#handling-missing-values) | [xeofs - Sanitizer](https://github.com/xarray-contrib/xeofs/blob/main/xeofs/preprocessing/sanitizer.py)
 
 ***
 **Baseline**
