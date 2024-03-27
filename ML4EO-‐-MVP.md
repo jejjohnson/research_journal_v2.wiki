@@ -21,6 +21,11 @@
 > We use a the classic DINEOF algorithm to perform gap-filling on missing data.
 
 ***
+**Missing Data Challenges**
+* Losses with masks
+* Initialization with missing data
+
+***
 **Baseline**
 * Classic DINEOF algorithm 
 * Iterative Updates
@@ -30,7 +35,7 @@
 
 ***
 **Stategy**
-1. Parameter Estimation w/ Missing Data - Probabilistic PCA
+1. Parameter Estimation w/ Probabilistic PCA
 2. State Estimation w/ PPCA AutoEncoder
 3. Latent State Estimation w/ PPCA Decoder
 
