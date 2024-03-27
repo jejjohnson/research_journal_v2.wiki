@@ -34,6 +34,10 @@
 * Covariance Matrix Regularizers (Laplacian)
 * Equilibrium Model Formulation
 
+**Examples**
+* Simplest Example (no fast eigenvalue solver) - [tieof](https://github.com/theleokul/tieof/blob/master/model/dineof.py)
+* Simple Example (no fast eigenvalue solver) - [PyPlume](https://github.com/jerukan/PyPlume/blob/master/pyplume/gapfill_algs/eof_functions.py)
+
 ***
 **Stategy**
 1. Parameter Estimation w/ Probabilistic PCA
