@@ -33,7 +33,7 @@
 
 ***
 **Missing Data Challenges**
-* Losses with masks
+* Losses with masks - [MVN - BayesNewton](https://github.com/AaltoML/BayesNewton/blob/main/bayesnewton/utils.py#L376) | [numpyro](https://num.pyro.ai/en/latest/distributions.html#numpyro.distributions.distribution.Distribution.mask)
 * Initialization with missing data
 * Land-Ocean Masks - [ xeofs - nan types](https://xeofs.readthedocs.io/en/latest/overview_2_features.html#handling-missing-values) | [xeofs - Sanitizer](https://github.com/xarray-contrib/xeofs/blob/main/xeofs/preprocessing/sanitizer.py)
 
@@ -59,7 +59,7 @@
 **Field Initialization**
 
 * Mean
-* Partial Convolutions
+* Partial Convolutions - [Astropy](https://docs.astropy.org/en/stable/convolution/index.html)
 
 **Weight Initialization**
 * scikit-learn - PCA 
