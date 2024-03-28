@@ -68,7 +68,7 @@
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
 * DINEOF w/ Missing Data
-* AE with missing data - [Keras](https://keras.io/examples/vision/autoencoder/)
+* AE with missing data - [CNN AE Denoiser - Keras](https://keras.io/examples/vision/autoencoder/) | [MAE - keras](https://keras.io/examples/vision/masked_image_modeling/)
 * PPCA from scratch
 * state estimation with PPCA AE
 * latent state estimation with PPCA Decoder
