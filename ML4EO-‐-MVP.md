@@ -72,3 +72,8 @@
 * PPCA from scratch
 * state estimation with PPCA AE
 * latent state estimation with PPCA Decoder
+* VAE from scratch
+* VAE generalization - Conditional Flow Model w/ Stochastic Transformations
+* state estimation w/ Conditional Flow
+* Latent State Estimation w/ Conditional Flow
+* Patch-Based Conditional Flow
