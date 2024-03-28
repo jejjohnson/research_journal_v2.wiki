@@ -12,6 +12,10 @@
 * Dynamical Emulators
 
 ***
+**Resources**
+* [EUMETSAT Training](https://training.eumetsat.int/course/view.php?id=424)
+
+***
 ### Gaussian Process
 
 
