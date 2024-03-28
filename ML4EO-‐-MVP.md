@@ -14,10 +14,13 @@
 ***
 **Resources**
 * [EUMETSAT Training](https://training.eumetsat.int/course/view.php?id=424)
-* Randomized SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html)
+* Computational Linear Algebra - [FastAI](https://github.com/fastai/numerical-linear-algebra)
+* Randomized SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html) | [Cola - TBD](https://github.com/wilson-labs/cola/tree/main/cola/linalg/tbd) | [rSVD - JAX](https://github.com/secretflow/spu/blob/main/sml/utils/extmath.py)
 * Truncated SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html)
 * PCA - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
 * Many Matrix Factorization & Decomposition Algorithms - [scikit-learn](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.decomposition)
+* Scalable Eigenvalue Decomposition on GPU - [Cola - Docs](https://cola.readthedocs.io/en/stable/package/cola.linalg.html#eigenvalues-and-eigenvectors)
+* Adjoint Matrix Linear Operator - [Cola - Adjoint](https://cola.readthedocs.io/en/stable/package/cola.ops.html) | [Cola - Linear Operator Method](https://cola.readthedocs.io/en/stable/package/cola.linear_operators.html)
 
 ***
 ### Gaussian Process
