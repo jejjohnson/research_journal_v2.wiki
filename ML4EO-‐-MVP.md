@@ -14,6 +14,9 @@
 ***
 **Resources**
 * [EUMETSAT Training](https://training.eumetsat.int/course/view.php?id=424)
+* Randomized SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html)
+* Truncated SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html)
+* [PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
 
 ***
 ### Gaussian Process
