@@ -64,9 +64,26 @@
 **Weight Initialization**
 * scikit-learn - PCA 
 
+***
+**Tutorials** - GP
+
+* Linear Regression
+* Basis Function - Polynomial, RBF, Spherical Harmonics
+* GPs from scratch
+* GPs with a PPL
+* Enhanced - Scale (inversion, logdet), Hardware (GPU), Algorithm (KNN)
+* Patch-Based GP Interpolation
+* Spherical Harmonics Basis
 
 ***
 **Tutorials**
+
+> In this tutorial, we will look at feature extractors as a way to fill in the gaps.
+> we will start with the simplest method: PCA/EOFs/POD which is a parametric linear method.
+> We will apply this method to missing data.
+> Afterwards, we will enhance this method by using more non-linear representations.
+
+
 * PCA From Scratch - EOFs Perspective
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
@@ -80,3 +97,19 @@
 * state estimation w/ Conditional Flow
 * Latent State Estimation w/ Conditional Flow
 * Patch-Based Conditional Flow
+
+
+***
+**Tutorials** - Dynamical Models
+
+> In this tutorial, we will work with dynamical models.
+> We will look at the anatomy of a state space model to understand all of the pieces.
+> Then we will look at the Dynamic Mode Decomposition as the simplest start.
+> Then we will look at some more non-linear structures taking inspiration from Numerical methods. 
+
+* Anatomy of a State Space Model - Initial Condition, Dynamical Model, Measurement Model
+* DMD From Scratch - [Video](https://youtu.be/-VENSFxJstU?si=xHft8s9FAnU0lI24)
+* Scaling -> Randomized SVD, Scalable Eigenvalue Decomposition
+* DMD as a Minimization Problem - OptDMD
+* DMD w/ Missing Observations
+* Conditional Flows
