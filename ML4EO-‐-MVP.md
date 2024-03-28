@@ -14,6 +14,7 @@
 ***
 **Resources**
 * [EUMETSAT Training](https://training.eumetsat.int/course/view.php?id=424)
+* Linear Algebra with xarray - [einstats](https://einstats.python.arviz.org/en/latest/index.html)
 * Computational Linear Algebra - [FastAI](https://github.com/fastai/numerical-linear-algebra)
 * Randomized SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html) | [Cola - TBD](https://github.com/wilson-labs/cola/tree/main/cola/linalg/tbd) | [rSVD - JAX](https://github.com/secretflow/spu/blob/main/sml/utils/extmath.py)
 * Truncated SVD - [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html)
