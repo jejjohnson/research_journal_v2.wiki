@@ -54,5 +54,17 @@
 
 * [RollOuts for Neural Operators](https://youtu.be/6Rf7i1Nj8MU?si=Ur6uxKk6XaC22-AT)
 
+### Terminal Warrior
+
+> [ webman](https://github.com/candrewlee14/webman)
+
+* cat —> bat
+* pip —> uv 
+* grep—> ripgrep
+* htop —> zenith
+* fswatch —> watchexec
+* ls —> eza
+* cd -> zoxide 
+* joshuto 
 
 
