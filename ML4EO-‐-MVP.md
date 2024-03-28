@@ -60,3 +60,15 @@
 
 **Weight Initialization**
 * scikit-learn - PCA 
+
+
+***
+**Tutorials**
+* PCA From Scratch - EOFs Perspective
+* PCA w/ scikit-learn - API, Scale
+* PCA as a minimization problem - 
+* DINEOF w/ Missing Data
+* AE with missing data - [Keras](https://keras.io/examples/vision/autoencoder/)
+* PPCA from scratch
+* state estimation with PPCA AE
+* latent state estimation with PPCA Decoder
