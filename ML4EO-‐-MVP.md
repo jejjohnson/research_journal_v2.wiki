@@ -85,12 +85,12 @@
 > Afterwards, we will enhance this method by using more non-linear representations.
 
 
-* PCA From Scratch - EOFs Perspective
+* PCA From Scratch - EOFs Perspective - [SVD or Eigs](http://comp6237.ecs.soton.ac.uk/lectures/pdf/04_covariance_HO_jh.pdf)
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
 * DINEOF w/ Missing Data
 * AE with missing data - [CNN AE Denoiser - Keras](https://keras.io/examples/vision/autoencoder/) | [MAE - keras](https://keras.io/examples/vision/masked_image_modeling/)
-* PPCA from scratch
+* PPCA from scratch - [PPCA w/ EM](https://github.com/ctgk/PRML/tree/main/prml/dimreduction)
 * state estimation with PPCA AE
 * latent state estimation with PPCA Decoder
 * VAE from scratch
