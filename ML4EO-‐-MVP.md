@@ -86,6 +86,7 @@
 
 
 * PCA From Scratch - EOFs Perspective - [SVD or Eigs](http://comp6237.ecs.soton.ac.uk/lectures/pdf/04_covariance_HO_jh.pdf)
+* Scalable PCA - [Jax + GPU + Randomized PCA](https://github.com/alonfnt/pcax/blob/main/pcax/pca.py)
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
 * DINEOF w/ Missing Data
