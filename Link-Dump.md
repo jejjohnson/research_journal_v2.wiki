@@ -68,3 +68,11 @@
 * joshuto 
 
 
+***
+## Spatial Operators
+
+### Graphs
+
+* xarray to networkx - [Example](https://github.com/cmdupuis3/gnn-workspace)
+
+
