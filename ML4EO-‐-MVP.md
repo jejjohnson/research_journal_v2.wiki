@@ -35,6 +35,7 @@
 * Many Matrix Factorization & Decomposition Algorithms - [scikit-learn](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.decomposition)
 * Scalable Eigenvalue Decomposition on GPU - [Cola - Docs](https://cola.readthedocs.io/en/stable/package/cola.linalg.html#eigenvalues-and-eigenvectors)
 * Adjoint Matrix Linear Operator - [Cola - Adjoint](https://cola.readthedocs.io/en/stable/package/cola.ops.html) | [Cola - Linear Operator Method](https://cola.readthedocs.io/en/stable/package/cola.linear_operators.html)
+* Overview - POD, DMD, etc - [libROM](https://www.librom.net/features.html#proper-orthogonal-decomposition)
 
 
 ***
