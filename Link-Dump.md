@@ -79,4 +79,12 @@
 
 * xarray to networkx - [Example](https://github.com/cmdupuis3/gnn-workspace)
 
+***
+## Research
 
+### Ocean
+
+* [A neural network-based method for merging ocean color and Argo data to extend surface bio-optical properties to depth: Retrieval of the particulate backscattering coefficient](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JC011408)
+* [An Alternative to Static Climatologies: Robust Estimation of Open Ocean CO2 Variables and Nutrient Concentrations From T, S, and O2 Data Using Bayesian Neural Networks](https://www.frontiersin.org/articles/10.3389/fmars.2018.00328)
+* [Recent variability of the global ocean carbon sink](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2014GB004853)
+* [A neural network-based estimate of the seasonal to inter-annual variability of the Atlantic Ocean carbon sink](https://bg.copernicus.org/articles/10/7793/2013/)
