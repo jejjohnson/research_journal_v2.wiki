@@ -11,7 +11,20 @@
 * Deep Equilibrium Models
 * Dynamical Emulators
 
+
 ***
+### Gaussian Process
+
+> The upside of interpolation methods is that they are physically consistent, i.e., things that are closer should be similar.
+> The downside of this is that it isn’t causally consistent. Especially with respect to time.
+> In addition, coordinate-based methods have trouble capturing multiscale activities because this requires many many samples which becomes expensive very fast.
+
+***
+### EOF
+
+> We use a the classic DINEOF algorithm to perform gap-filling on missing data.
+
+* **
 **Resources**
 * [EUMETSAT Training](https://training.eumetsat.int/course/view.php?id=424)
 * Linear Algebra with xarray - [einstats](https://einstats.python.arviz.org/en/latest/index.html)
@@ -23,14 +36,6 @@
 * Scalable Eigenvalue Decomposition on GPU - [Cola - Docs](https://cola.readthedocs.io/en/stable/package/cola.linalg.html#eigenvalues-and-eigenvectors)
 * Adjoint Matrix Linear Operator - [Cola - Adjoint](https://cola.readthedocs.io/en/stable/package/cola.ops.html) | [Cola - Linear Operator Method](https://cola.readthedocs.io/en/stable/package/cola.linear_operators.html)
 
-***
-### Gaussian Process
-
-
-***
-### EOF
-
-> We use a the classic DINEOF algorithm to perform gap-filling on missing data.
 
 ***
 **Missing Data Challenges**
