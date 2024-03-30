@@ -86,7 +86,7 @@
 
 
 * PCA From Scratch - EOFs Perspective - [SVD or Eigs](http://comp6237.ecs.soton.ac.uk/lectures/pdf/04_covariance_HO_jh.pdf) | [A Tutorial on the Proper Orthogonal  Decomposition](https://depositonce.tu-berlin.de/bitstream/11303/9456/5/podnotes_aiaa2019.pdf)
-* Scalable PCA - [Jax + GPU + Randomized PCA](https://github.com/alonfnt/pcax/blob/main/pcax/pca.py)
+* Scalable PCA From Scratch - [Jax + GPU + Randomized PCA](https://github.com/alonfnt/pcax/blob/main/pcax/pca.py) | [Randomized Eigs](https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/utils/extmath.py#L562)
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
 * DINEOF w/ Missing Data
