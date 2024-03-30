@@ -68,13 +68,23 @@
 ***
 **Tutorials** - GP
 
-* Linear Regression
-* Basis Function - Polynomial, RBF, Spherical Harmonics
+* Locality - K-Nearest Neighbours (Unstructured, Semantic) vs Radius Neighbours (Structured)
+* Weighted Distances - Inverse, RBF
+* Scale - Algorithm (KD-Tree, Ball-Tree)
+* Scale - Hardware (Parallel CPU, GPU)
+* Kernel Density Estimation
 * GPs from scratch
 * GPs with a PPL
-* Enhanced - Scale (inversion, logdet), Hardware (GPU), Algorithm (KNN)
-* Patch-Based GP Interpolation
-* Spherical Harmonics Basis
+* Scale - Algorithm (Subset, Approximate Kernel - inversion, logdet), Hardware (GPU)
+* Reduced Points - Sparse GP (Fixed vs Variable)
+* Locality at Scale - Patches - Split-Apply-Combine (Patch Size, Stride, DataLoader, Weighted Stitching)
+* MegaScale Patching from the cloud
+* Patches - MegaScale Combination with memory issues
+* Patches vs Neighbours
+* Patch-Based - GP & SparseGP Interpolation
+* Linear Regression
+* Basis Function - Polynomial, RBF, Spherical Harmonics
+* Neural Fields
 
 ***
 **Tutorials**
@@ -115,4 +125,5 @@
 * Scaling -> Randomized SVD, Scalable Eigenvalue Decomposition
 * DMD as a Minimization Problem - OptDMD
 * DMD w/ Missing Observations
+* Markovian Gaussian Process
 * Conditional Flows
