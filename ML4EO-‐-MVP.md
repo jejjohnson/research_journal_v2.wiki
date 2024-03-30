@@ -89,6 +89,7 @@
 * Scalable PCA From Scratch - [Jax + GPU + Randomized PCA](https://github.com/alonfnt/pcax/blob/main/pcax/pca.py) | [Randomized Eigs](https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/utils/extmath.py#L562)
 * PCA w/ scikit-learn - API, Scale
 * PCA as a minimization problem - 
+* PCA w/ Observation Operator (Missing Data) - [DEQ vs BiLevelOpt](https://arxiv.org/abs/2206.13193) | [Amortization Tutorial](https://arxiv.org/abs/2202.00665)
 * DINEOF w/ Missing Data
 * AE with missing data - [CNN AE Denoiser - Keras](https://keras.io/examples/vision/autoencoder/) | [MAE - keras](https://keras.io/examples/vision/masked_image_modeling/)
 * PPCA from scratch - [PPCA w/ EM](https://github.com/ctgk/PRML/tree/main/prml/dimreduction)
