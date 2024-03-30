@@ -13,6 +13,10 @@
 * Link to webpage with example access points - [EarthAccess](https://podaac.github.io/tutorials/quarto_text/ECCO.html)
 * also includes other links to other datasets - ECCO, GHRSST, OPERA, Sentinel-6, SMAP, S-MODE
 
+
+**GLORYS**
+* CMEMs https://github.com/meom-group/download-datasets/tree/main/cmems
+
 ***
 
 **xarray & ml datasets**
