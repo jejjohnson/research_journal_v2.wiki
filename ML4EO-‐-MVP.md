@@ -108,7 +108,7 @@
 * PCA w/ Observation Operator (Missing Data) - [DEQ vs BiLevelOpt](https://arxiv.org/abs/2206.13193) | [Amortization Tutorial](https://arxiv.org/abs/2202.00665)
 * DINEOF w/ Missing Data
 * AE with missing data - [CNN AE Denoiser - Keras](https://keras.io/examples/vision/autoencoder/) | [MAE - keras](https://keras.io/examples/vision/masked_image_modeling/)
-* PPCA from scratch - [PPCA w/ EM](https://github.com/ctgk/PRML/tree/main/prml/dimreduction) | has [PPCA w/ EM - Tipping](https://github.com/zzaym/Probabilistic-and-Bayesian-PCA/blob/master/ppca.py)
+* PPCA from scratch - [PPCA w/ EM](https://github.com/ctgk/PRML/tree/main/prml/dimreduction) | has [PPCA w/ EM - Tipping](https://github.com/zzaym/Probabilistic-and-Bayesian-PCA/blob/master/ppca.py) | [PPCA w/ EM (clear)](https://github.com/ctgk/PRML/blob/main/prml/dimreduction/pca.py)
 * PPCA w/ Missing Data - [PPCA + EM](https://github.com/allentran/pca-magic/blob/master/ppca/_ppca.py)
 * PPCA with Numpyro
 * state estimation with PPCA AE
