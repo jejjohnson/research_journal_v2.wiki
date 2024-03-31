@@ -109,6 +109,7 @@
 * DINEOF w/ Missing Data
 * AE with missing data - [CNN AE Denoiser - Keras](https://keras.io/examples/vision/autoencoder/) | [MAE - keras](https://keras.io/examples/vision/masked_image_modeling/)
 * PPCA from scratch - [PPCA w/ EM](https://github.com/ctgk/PRML/tree/main/prml/dimreduction)
+* PPCA w/ Missing Data - [PPCA + EM](https://github.com/allentran/pca-magic/blob/master/ppca/_ppca.py)
 * PPCA with Numpyro
 * state estimation with PPCA AE
 * latent state estimation with PPCA Decoder
