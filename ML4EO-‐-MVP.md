@@ -76,7 +76,7 @@
 
 * Locality - K-Nearest Neighbours (Unstructured, Semantic) vs Radius Neighbours (Structured)
 * Weighted Distances - Inverse, RBF
-* Scale - Algorithm (KD-Tree, Ball-Tree)
+* Scale - Algorithm (KD-Tree, Ball-Tree, [R-Tree](https://towardsdatascience.com/speed-up-your-geospatial-data-analysis-with-r-trees-4f75abdc6025), [PyNNDescent](https://github.com/lmcinnes/pynndescent))
 * Scale - Hardware (Parallel CPU, GPU)
 * Kernel Density Estimation
 * GPs from scratch
